@@ -20,5 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Skill content fetched from the MCP server has separate terms; see
+Note: this MIT licence covers the connector wrapper and documentation in this
+repo only. For fetched skill content, consult the terms for that version in
+the source repository:
 https://github.com/openaccountants/openaccountants/blob/main/LICENSING.md
